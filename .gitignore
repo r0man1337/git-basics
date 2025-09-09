@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# редакторы
+.vscode/
+
+# Python/Node (если встретится)
+venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
